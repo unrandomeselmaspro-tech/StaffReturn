@@ -1,0 +1,9 @@
+# Mensaje al volver a tu posicion (deja "" para no mostrar nada). Soporta colores con &
+message: "&aHas vuelto a tu posicion anterior."
+
+# Ticks de espera antes de teletransportarte al salir del modo staff.
+# Da tiempo a MaxStaff de terminar de restaurar inventario/gamemode.
+return-delay-ticks: 2
+
+# Cada cuantos ticks revisa el modo staff (1 = lo mas preciso, 20 = 1 segundo)
+check-interval-ticks: 1
