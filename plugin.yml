@@ -1,6 +1,0 @@
-name: StaffReturn
-version: 1.0.0
-main: com.troll.staffreturn.StaffReturn
-api-version: '26.2'
-depend: [MaxStaff]
-description: Addon de MaxStaff - te devuelve a tu posicion anterior al salir del modo staff
