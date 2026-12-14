@@ -1,0 +1,8 @@
+# Mensaje al volver a tu posicion (deja "" para no mostrar nada). Soporta colores con &
+message: "&aHas vuelto a tu posicion anterior."
+
+# Si el staff sale del servidor estando en modo staff, intentar dejarlo en su posicion original
+teleport-on-quit: true
+
+# Cada cuantos ticks revisa el modo staff (1 = lo mas preciso, 20 = 1 segundo)
+check-interval-ticks: 1
